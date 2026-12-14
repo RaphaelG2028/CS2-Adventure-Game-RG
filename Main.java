@@ -77,7 +77,7 @@ public class Main {
          {
             System.out.println("\"No pass, no ride,\" the operator says.");
             System.out.println("Just then, Ms. Dinko and a group of teachers crowd onto the elevator.");
-            // PASTE THE STAIRS / SNEAK-BEHIND-MS.-DINKO CHOICE HERE
+            // fin THE STAIRS / SNEAK BEHIND mS.DINKO CHOICE HERE
          }
          else
          {
