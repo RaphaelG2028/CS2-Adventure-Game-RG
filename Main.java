@@ -77,8 +77,26 @@ public class Main {
          {
             System.out.println("\"No pass, no ride,\" the operator says.");
             System.out.println("Just then, Ms. Dinko and a group of teachers crowd onto the elevator.");
-            // fin THE STAIRS / SNEAK BEHIND mS.DINKO CHOICE HERE
-         }
+            command = getCommand("Do you take the STAIRS (s) or try to SNEAK on behind Ms. Dinko (e)?");
+
+            if (command.equals("s"))
+            {
+               System.out.println("You join the crowd in the stairwell. Six flights.");
+               System.out.println("Someone's backpack hits you on every landing, but you make it.");
+            }
+            else if (command.equals("e"))
+            {
+               System.out.println("You duck behind Ms. Dinko as the operator closes the gate...");
+               System.out.println("Ms. Dinko turns around. \"Do you have an elevator pass?\"");
+               System.out.println("You don't. She walks you straight to the dean's office.");
+               System.out.println("GAME OVER. Lunch detention for a week.");
+               return;
+            }
+            else
+            {
+               System.out.println("Bad input. Press RUN to restart!");
+               return;
+            }         }
          else
          {
             System.out.println("Bad input. Press RUN to restart!");
@@ -95,55 +113,13 @@ public class Main {
          System.out.println("Bad input. Press RUN to restart!");
          return;
       }
-System.out.println("\nYou walk into the lobby. Your class is on the 6th floor.");
-      System.out.println("The elevator operator is holding the elevator door open.");
-      System.out.println("The stairwell is around the corner.");
-
-      command = getCommand("Do you take the ELEVATOR (e) or the STAIRS (s)?");
-
-      if (command.equals("e"))
-      {
-         System.out.println("You step up to the elevator. The operator keeps all the elevator");
-         System.out.println("passes in a folder inside the elevator. He flips through it.");
-
-         command = getCommand("Is there an elevator pass with your name on it? (y/n)");
-
-         if (command.equals("y"))
-         {
-            System.out.println("\"Here you are,\" he says, and lets you on. He pulls the lever.");
-            System.out.println("But the elevator is packed, and it stops on EVERY floor.");
-            System.out.println("2... 3... 4... The clock is about to change.");
-
-            command = getCommand("Do you STAY on the elevator (w) or get off and take the STAIRS (s)?");
-
-            if (command.equals("w"))
-            {
-               isLate = true;
-               System.out.println("The doors finally open on 6... right after the bell rings.");
-               System.out.println("You're late.");
-            }
-            else if (command.equals("s"))
-            {
-               System.out.println("You squeeze off on 4 and run up two flights.");
-               System.out.println("You make it to the 6th floor right as the bell rings.");
-            }
-            else
-            {
-               System.out.println("Bad input. Press RUN to restart!");
-               return;
-            }
-         }
-         else if (command.equals("n"))
-         {
-            System.out.println("\"No pass, no ride,\" the operator says.");
-            System.out.println("Just then, Ms. Dinko and a group of teachers crowd onto the elevator.");
 
    } 
    private static Scanner scan = new Scanner(System.in);
 
    public static String getCommand(String prompt)
    {
-      System.out.println("\n▶︎▶︎▶︎ " + prompt);
+      System.out.println("\n: " + prompt);
       String command = scan.nextLine().toLowerCase().trim();
       return command;
    } 
