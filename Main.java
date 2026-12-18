@@ -84,7 +84,7 @@ public class Main {
             System.out.println("Bad input. Press RUN to restart!");
             return;
          }
-      } // END OF ELEVATOR (e) BRANCH
+      } // END OF ELEVATOR 
       else if (command.equals("s"))
       {
          System.out.println("You take the stairs. Six flights. Your legs burn.");
@@ -96,7 +96,7 @@ public class Main {
          return;
       }
 
-      // PASTE SCENE 3 (THE 6TH FLOOR) HERE
+      // 3 (THE 6TH FLOOR) HERE
 
    } // END OF MAIN METHOD
 
