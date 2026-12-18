@@ -116,9 +116,10 @@ public class Main {
    } 
    private static Scanner scan = new Scanner(System.in);
 
-   public static String getCommand(String prompt)
+      public static String getCommand(String prompt)
    {
       System.out.println("\n: " + prompt);
+      String command = scan.nextLine().toLowerCase().trim();
       return command;
-   } 
+   }
 } 
