@@ -34,7 +34,7 @@ public class Main {
          return; // ends early
       }
 
-      // SCENE 2LOBBY 
+      // SCENE 2LOBY 
       System.out.println("\nYou walk into the lobby. Your class is on the 6th floor.");
       System.out.println("The elevator operator is holding the elevator door open.");
       System.out.println("The stairwell is around the corner.");
@@ -95,12 +95,50 @@ public class Main {
          System.out.println("Bad input. Press RUN to restart!");
          return;
       }
+System.out.println("\nYou walk into the lobby. Your class is on the 6th floor.");
+      System.out.println("The elevator operator is holding the elevator door open.");
+      System.out.println("The stairwell is around the corner.");
 
-      // 3 (THE 6TH FLOOR) HERE
+      command = getCommand("Do you take the ELEVATOR (e) or the STAIRS (s)?");
 
-   } // END OF MAIN METHOD
+      if (command.equals("e"))
+      {
+         System.out.println("You step up to the elevator. The operator keeps all the elevator");
+         System.out.println("passes in a folder inside the elevator. He flips through it.");
 
-   // One shared Scanner for the whole program (never closed)
+         command = getCommand("Is there an elevator pass with your name on it? (y/n)");
+
+         if (command.equals("y"))
+         {
+            System.out.println("\"Here you are,\" he says, and lets you on. He pulls the lever.");
+            System.out.println("But the elevator is packed, and it stops on EVERY floor.");
+            System.out.println("2... 3... 4... The clock is about to change.");
+
+            command = getCommand("Do you STAY on the elevator (w) or get off and take the STAIRS (s)?");
+
+            if (command.equals("w"))
+            {
+               isLate = true;
+               System.out.println("The doors finally open on 6... right after the bell rings.");
+               System.out.println("You're late.");
+            }
+            else if (command.equals("s"))
+            {
+               System.out.println("You squeeze off on 4 and run up two flights.");
+               System.out.println("You make it to the 6th floor right as the bell rings.");
+            }
+            else
+            {
+               System.out.println("Bad input. Press RUN to restart!");
+               return;
+            }
+         }
+         else if (command.equals("n"))
+         {
+            System.out.println("\"No pass, no ride,\" the operator says.");
+            System.out.println("Just then, Ms. Dinko and a group of teachers crowd onto the elevator.");
+
+   } 
    private static Scanner scan = new Scanner(System.in);
 
    public static String getCommand(String prompt)
