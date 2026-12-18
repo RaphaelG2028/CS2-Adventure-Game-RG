@@ -8,7 +8,7 @@ public class Main {
       boolean isLate = false; 
 
       //  SCENE 1 etnering 
-      System.out.println("It's 8:02 AM. You walk through the front doors of school.");
+      System.out.println("It's 8:14 AM. You walk through the front doors of school.");
       System.out.println("Students are holding up the QR codes on their IDs to the scanners by the door.");
       System.out.println("The security guard is watching closely.");
 
@@ -30,7 +30,7 @@ public class Main {
       }
       else
       {
-         System.out.println("Bad input. Press RUN to restart!");
+         System.out.println("nope. Press RUN to restart!");
          return; // ends early
       }
 
@@ -77,12 +77,11 @@ public class Main {
          {
             System.out.println("\"No pass, no ride,\" the operator says.");
             System.out.println("Just then, Ms. Dinko and a group of teachers crowd onto the elevator.");
-            command = getCommand("Do you take the STAIRS (s) or try to SNEAK on behind Ms. Dinko (e)?");
+            command = getCommand(" take the STAIRS (s) or try to SNEAK on behind Ms. Dinko (e)?");
 
             if (command.equals("s"))
             {
-               System.out.println("You join the crowd in the stairwell. Six flights.");
-               System.out.println("Someone's backpack hits you on every landing, but you make it.");
+               System.out.println("You join the crowd in the stairwell.");
             }
             else if (command.equals("e"))
             {
@@ -105,8 +104,8 @@ public class Main {
       } // END OF ELEVATOR 
       else if (command.equals("s"))
       {
-         System.out.println("You take the stairs. Six flights. Your legs burn.");
-         System.out.println("You make it to the 6th floor right as the bell rings, out of breath.");
+         System.out.println("You take the stairs. Your legs burn.");
+         System.out.println("You make it to the 6th floor right as the clock turns *:15, out of breath.");
       }
       else
       {
@@ -120,7 +119,6 @@ public class Main {
    public static String getCommand(String prompt)
    {
       System.out.println("\n: " + prompt);
-      String command = scan.nextLine().toLowerCase().trim();
       return command;
    } 
 } 
